@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.9*%
+%TF.CreationDate,2026-12-19T15:00:43+05:30*%
+%TF.ProjectId,sensor-amp-pcb,73656e73-6f72-42d6-916d-702d7063622e,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-19 15:00:43*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X134500000Y-87500000D02*
+X175500000Y-87500000D01*
+X175500000Y-122500000D01*
+X134500000Y-122500000D01*
+X134500000Y-87500000D01*
+M02*
