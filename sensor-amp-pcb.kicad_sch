@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "0239caef-44f0-4f8e-9e4c-047ce70ebd5e")
 	(paper "A4")
+	(title_block
+		(title "Sensor Amplifier PCB (Gain x41)")
+		(date "2026-12-22")
+		(rev "1.0")
+		(company "Siddharth P S")
+		(comment 1 "Designed and DRC-verified in KiCad. Not yet fabricated or bench-tested.")
+	)
 	(lib_symbols
 		(symbol "Amplifier_Operational:MCP6002-xSN"
 			(pin_names
