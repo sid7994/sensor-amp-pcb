@@ -25,7 +25,7 @@ roughly 0–4.1 V, sized for an Arduino-class ADC input.
 
 ## Verification
 - Single-supply 5 V circuit in `ltspice/` (expected results in its
-  README; first simulation run pending)
+  README; simulated in LTspice 22 Dec 2026: 0-100 mV in, 0-4.10 V out, gain 41)
 - KiCad ERC: 0 errors, 0 warnings
 - KiCad DRC: 0 errors, 0 unconnected
 - Gerber + drill files exported in `gerbers/`, BOM in `sensor-amp-pcb.csv`
