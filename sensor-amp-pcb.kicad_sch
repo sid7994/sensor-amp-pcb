@@ -1827,7 +1827,7 @@
 		(fields_autoplaced yes)
 		(uuid "22c3145e-fe95-4268-8f8e-8a1c9f18c8ba")
 		(property "Reference" "J3"
-			(at 170.18 88.8999 90)
+			(at 172.72 88.8999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1838,7 +1838,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 170.18 91.4399 90)
+			(at 172.72 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
