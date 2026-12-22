@@ -17,7 +17,7 @@ as a non-inverting amplifier on a single 5 V supply.
 
 | Part | Value | Role |
 |---|---|---|
-| U1 | UniversalOpAmp2, `level.2` | stand-in for one MCP6002 channel (see model note) |
+| U1 | UniversalOpAmp2 (embedded behavioral model) | stand-in for one MCP6002 channel (see model note) |
 | R1 | 40 kΩ | feedback resistor, output → In− |
 | R2 | 1 kΩ | In− → GND |
 | Vin | DC 0.05 V, swept | sensor input, 0–100 mV |
@@ -55,9 +55,9 @@ the `.dc` sweep alone shows the transfer curve.
 
 ## Model note — UniversalOpAmp2 vs real MCP6002
 
-U1 is LTspice's built-in UniversalOpAmp2 (`SpiceModel level.2`,
-`ModelFile UniversalOpamps2.sub`), with parameters nudged toward the MCP6002:
-`Avol=1Meg GBW=1Meg Slew=600k`, `ilimit=25m rail=0 Vos=0`. That is an
+U1 is an embedded behavioral UniversalOpAmp2 subckt in the .asc itself
+(no external library needed), with parameters nudged toward the MCP6002:
+`Avol=100k GBW=1Meg Slew=600k`, Vos=0, output clamped 50 mV from the rails. That is an
 approximation of bandwidth/slew only — it is **not** a Microchip MCP6002
 model, and `rail=0` lets the output swing essentially rail-to-rail.
 
@@ -66,7 +66,7 @@ Vos is up to **4.5 mV max**, and at gain 41 that is up to
 `4.5 mV × 41 ≈ 184 mV` of output offset (either sign, part-dependent).
 So on hardware, 0 mV in does not guarantee 0 V out — expect up to ~±0.18 V,
 and inputs below a few mV are buried in offset. The simulation with Vos = 0
-will not show this; to see it, set `Vos=4.5m` in U1's SpiceLine and re-run.
+will not show this; to see it, add a 4.5 mV source in series with U1's In+ pin and re-run.
 
 Also not modelled: input bias current through the 40 kΩ/1 kΩ divider,
 resistor tolerance (gain error ≈ tolerance of the 40:1 ratio), and the
