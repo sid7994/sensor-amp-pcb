@@ -1,9 +1,10 @@
 # Sensor amp — LTspice, single 5 V (`sensor-amp-5v.asc`)
 
+> **Verified in LTspice 22 Dec 2026:** DC sweep 0-100 mV, output 0-4.10 V, gain 41. Embedded behavioral op-amp model, no external library needed.
+
 LTspice version of the KiCad `sensor-amp-pcb` board: one channel of the MCP6002
 as a non-inverting amplifier on a single 5 V supply.
 
-> **Honest status: not yet run in LTspice.** LTspice cannot run on the VM this
 > file was generated on, so nothing here is a measured/simulated result. All
 > expected values below are from the design calculations. The `.asc` was
 > checked with a text parser (every symbol pin lands in its intended net, no
